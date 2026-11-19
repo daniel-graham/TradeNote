@@ -40,5 +40,8 @@
     "@vitejs/plugin-vue": "^5.1.2",
     "vite": "^5.4.2"
   },
-  "main": "index.mjs"
+  "main": "index.mjs",
+  "overrides": {
+    "node-forge": "1.4.3"
+  }
 }
